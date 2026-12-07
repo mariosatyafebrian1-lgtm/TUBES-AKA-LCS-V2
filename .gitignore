@@ -1,0 +1,30 @@
+
+# Dependencies
+node_modules/
+frontend/node_modules/
+
+# Build output
+dist/
+frontend/dist/
+build/
+
+# C++ compiled files
+bin/
+obj/
+backend/bin/
+*.exe
+*.o
+*.obj
+*.dll
+
+# IDE
+*.layout
+*.depend
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
